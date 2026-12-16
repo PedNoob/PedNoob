@@ -4,7 +4,7 @@ I make small, free hobby games as **PedNoob**.
 
 ---
 
-## 🎮 Token Invaders
+## <img src="assets/token-invaders.png" width="32" align="center" alt=""> Token Invaders
 
 An arcade game for VS Code (and Cursor, VSCodium, Windsurf) that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing.
 
@@ -17,7 +17,7 @@ Free and open source (MIT).
 
 <sub>Unofficial fan project, not affiliated with Anthropic.</sub>
 
-## 🌀 Re:absorb *(coming soon)*
+## <img src="assets/reabsorb.svg" width="32" align="center" alt=""> Re:absorb *(coming soon)*
 
 **Your deaths become your power.** You start every run as a single line. Kill the shapes that hunt you and absorb what they leave behind. When you die, your body stays where you fell, forever. Next run, reach your old bodies and absorb them to grow stronger, until you can beat the bosses.
 

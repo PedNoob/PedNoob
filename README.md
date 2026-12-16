@@ -1,6 +1,6 @@
 ### Hi, I'm Pedram 👋
 
-I make small, free hobby games as **PedNoob**.
+I make small hobby games as **PedNoob**.
 
 ---
 

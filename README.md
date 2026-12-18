@@ -13,7 +13,7 @@ An arcade game for VS Code (and Cursor, VSCodium, Windsurf) that turns your live
 </a>
 
 Free and open source (MIT).
-[GitHub](https://github.com/PedNoob/token-invaders) · [Open VSX](https://open-vsx.org/extension/pednoob/token-invaders)
+[GitHub](https://github.com/PedNoob/token-invaders) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=pednoob.token-invaders) · [Open VSX](https://open-vsx.org/extension/pednoob/token-invaders)
 
 <sub>Unofficial fan project, not affiliated with Anthropic.</sub>
 

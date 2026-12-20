@@ -6,7 +6,7 @@ I make small hobby games as **PedNoob**.
 
 ## <img src="assets/token-invaders.png" width="44" align="center" alt=""> Token Invaders
 
-An arcade game for VS Code (and Cursor, VSCodium, Windsurf) that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing.
+An arcade game for VS Code (and Cursor, VSCodium, Windsurf) that turns your live Claude Code session into falling words to shoot, so you keep an eye on what the agent is doing. **No AI and no network:** it just reads Claude Code's session logs on your computer.
 
 <a href="https://github.com/PedNoob/token-invaders">
   <img src="https://raw.githubusercontent.com/PedNoob/token-invaders/main/docs/demo.gif" alt="Token Invaders demo" width="600">

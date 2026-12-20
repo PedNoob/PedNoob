@@ -2,6 +2,8 @@
 
 I make small hobby games as **PedNoob**.
 
+<a href="https://github.com/PedNoob/token-invaders"><img src="assets/token-invaders.png" width="72" alt="Token Invaders" title="Token Invaders"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb.svg" width="72" alt="Re:absorb" title="Re:absorb (coming soon)"></a>
+
 ---
 
 <a href="https://github.com/PedNoob/token-invaders"><img src="https://raw.githubusercontent.com/PedNoob/token-invaders/main/docs/banner.png" alt="Token Invaders: shoot down your live Claude Code session" width="100%"></a>
@@ -17,7 +19,7 @@ Free and open source (MIT).
 
 <sub>Unofficial fan project, not affiliated with Anthropic.</sub>
 
-<br>
+---
 
 <img src="assets/reabsorb-banner.png" alt="Re:absorb: Your deaths become your power. A game by PedNoob" width="100%">
 
@@ -26,6 +28,10 @@ Free and open source (MIT).
 Three modes (Orbit, Snake, Endless), 5 bosses, and music that grows as you absorb your old bodies. Best on phones, and it works on computers too. No ads, no tracking.
 
 Free on [itch.io](https://pednoob.itch.io/reabsorb) (not public yet, soon!), and on mobile later.
+
+<a href="https://www.youtube.com/shorts/2apv96IS6XA"><img src="https://i.ytimg.com/vi/2apv96IS6XA/maxresdefault.jpg" alt="Re:absorb trailer on YouTube" width="600"></a>
+
+▶️ [Watch the trailer on YouTube](https://www.youtube.com/shorts/2apv96IS6XA)
 
 ---
 

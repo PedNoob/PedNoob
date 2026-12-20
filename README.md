@@ -29,9 +29,7 @@ Three modes (Orbit, Snake, Endless), 5 bosses, and music that grows as you absor
 
 Free on [itch.io](https://pednoob.itch.io/reabsorb) (not public yet, soon!), and on mobile later.
 
-<a href="https://www.youtube.com/shorts/2apv96IS6XA"><img src="https://i.ytimg.com/vi/2apv96IS6XA/maxresdefault.jpg" alt="Re:absorb trailer on YouTube" width="600"></a>
-
-▶️ [Watch the trailer on YouTube](https://www.youtube.com/shorts/2apv96IS6XA)
+<a href="https://www.youtube.com/shorts/2apv96IS6XA"><img src="assets/reabsorb-trailer.jpg" alt="Re:absorb trailer on YouTube" title="Watch the trailer on YouTube" width="270"></a>
 
 ---
 

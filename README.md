@@ -2,7 +2,7 @@
 
 I make small hobby games as **PedNoob**.
 
-<a href="https://github.com/PedNoob/token-invaders"><img src="assets/token-invaders.png" width="72" alt="Token Invaders" title="Token Invaders"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb.svg" width="72" alt="Re:absorb" title="Re:absorb (coming soon)"></a>
+<a href="https://github.com/PedNoob/token-invaders"><img src="assets/token-invaders.png" width="72" alt="Token Invaders" title="Token Invaders"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb.svg" width="72" alt="Re:absorb" title="Re:absorb"></a>
 
 ---
 
@@ -21,13 +21,13 @@ Free and open source (MIT).
 
 ---
 
-<img src="assets/reabsorb-banner.png" alt="Re:absorb: Your deaths become your power. A game by PedNoob" width="100%">
+<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb-banner.png" alt="Re:absorb: Your deaths become your power. A game by PedNoob" width="100%"></a>
 
-**Coming soon.** You start every run as a single line. Kill the shapes that hunt you and absorb what they leave behind. When you die, your body stays where you fell, forever. Next run, reach your old bodies and absorb them to grow stronger, until you can beat the bosses.
+You start every run as a single line. Kill the shapes that hunt you and absorb what they leave behind. When you die, your body stays where you fell, forever. Next run, reach your old bodies and absorb them to grow stronger, until you can beat the bosses.
 
 Three modes (Orbit, Snake, Endless), 5 bosses, and music that grows as you absorb your old bodies. Best on phones, and it works on computers too. No ads, no tracking.
 
-Free on [itch.io](https://pednoob.itch.io/reabsorb) (not public yet, soon!), and on mobile later.
+**[Play free in your browser on itch.io](https://pednoob.itch.io/reabsorb)**, mobile app later.
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=QZlERzjSldg"><img src="assets/reabsorb-trailer.jpg" alt="Re:absorb trailer on YouTube" title="Watch the trailer on YouTube" width="270"></a>

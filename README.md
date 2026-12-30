@@ -1,8 +1,8 @@
 ### Hi, I'm Pedram 👋
 
-I make small hobby games as **PedNoob**.
+I make hobby projects and games as **PedNoob**.
 
-<a href="https://github.com/PedNoob/token-invaders"><img src="assets/token-invaders.png" width="72" alt="Token Invaders" title="Token Invaders"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb.svg" width="72" alt="Re:absorb" title="Re:absorb"></a>
+<a href="https://github.com/PedNoob/token-invaders"><img src="assets/token-invaders.png" width="72" alt="Token Invaders" title="Token Invaders"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.itch.io/reabsorb"><img src="assets/reabsorb.svg" width="72" alt="Re:absorb" title="Re:absorb"></a>&emsp;&emsp;&emsp;<a href="https://pednoob.github.io/invention-of-sleep/"><img src="assets/invention-of-sleep.png" width="72" alt="The Invention of Sleep" title="The Invention of Sleep"></a>
 
 ---
 
@@ -32,6 +32,20 @@ Three modes (Orbit, Snake, Endless), 5 bosses, and music that grows as you absor
 <p align="center">
   <a href="https://www.youtube.com/watch?v=QZlERzjSldg"><img src="assets/reabsorb-trailer.jpg" alt="Re:absorb trailer on YouTube" title="Watch the trailer on YouTube" width="270"></a>
 </p>
+
+---
+
+<a href="https://pednoob.github.io/invention-of-sleep/"><img src="assets/invention-of-sleep-banner.jpg" alt="The Invention of Sleep, a picture book by PedNoob: a very tired family of four under a starry sky" width="100%"></a>
+
+**The Invention of Sleep** | **اختراعِ خواب**
+
+Long, long ago, nobody slept. There were no beds, no pillows, and not even a word for it. Then one very tired family found out by accident. A free bedtime picture book in English and Persian.
+
+**[Read it free in your browser](https://pednoob.github.io/invention-of-sleep/)** · [نسخه‌ی فارسی](https://pednoob.github.io/invention-of-sleep/#fa-cover)
+
+I'd love to hear what you think: there's a feedback button on the last page.
+
+<sub>Story by PedNoob, pictures made with AI. © 2027 PedNoob. All rights reserved.</sub>
 
 ---
 
